@@ -24,6 +24,9 @@
 - [PySimpleGUI for Python Development](https://github.com/TempeHS/PySimpleGUI-4-GPL3v) library, docs and demos.
 - [Pygame for Python Game Development](https://github.com/TempeHS/TEMPEHS_PyGame_DevContainer) VNC configuration to develop in a codepsace.
 - [Python Exam/Test Extension Restricted DevContainer](https://github.com/TempeHS/Python_DevContainer_Examination_Environment) configuration files.
+- [C++ Desktop Application Compiler and Test Environment Linux/Windows](https://github.com/TempeHS/TempeHS_CPP_DevContainer) VNC configuration to develop in a codepsace.
+- [C# Desktop Application Compiler and Test Environment Linux/Windows](https://github.com/TempeHS/TempeHS_CSharp_DevContainer) VNC configuration to develop in a codepsace.
+
 
 ## Important Visual Studio Code Settings
 
